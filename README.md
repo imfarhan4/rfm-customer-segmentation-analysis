@@ -56,29 +56,41 @@ RFM analysis evaluates customers using three dimensions:
 
 Customers are evaluated using RFM scores and classified into seven business segments:
 
-| Customer Segment | Description |
-|---|---|
-| Excellent | Customers with strong overall purchasing engagement and value. |
-| Good | Customers demonstrating positive purchasing behavior. |
-| New | Recently acquired customers with limited purchasing history. |
-| Promising | Customers showing potential for future engagement. |
-| At Risk | Previously engaged customers who may need re-engagement. |
-| Lost | Customers with low recent purchasing engagement. |
-| Regular | Customers demonstrating consistent purchasing behavior. |
+- **Excellent**
+- **Good**
+- **New**
+- **Promising**
+- **At Risk**
+- **Lost**
+- **Regular**
 
-## Live Power BI Dashboard
+These segments help identify customer value, purchasing engagement, and opportunities for targeted marketing and retention strategies.
 
-The Power BI dashboard provides an interactive view of business performance and customer segmentation.
+## Power BI Dashboard
 
-![Power BI Dashboard Preview](screenshots/dashboard-preview.png)
+The interactive Power BI dashboard consists of three main pages:
 
-**[View Live Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZjlkMzFiMjYtMTJjYy00ODllLWFmODgtYTc5NDQ0YjlkNTRiIiwidCI6IjhkYzU2OGVmLTY1MjctNGM0Ni1iYWIyLWE1YjI5MzYyZDljOSJ9)**
+### 1. Home / Navigation
 
-### Dashboard Pages
+![Home and Navigation Dashboard](screenshots/home-navigation.png)
 
-1. **Home / Navigation:** Project introduction and navigation between dashboard sections.
-2. **Business Overview:** Overall business performance and customer-related KPIs.
-3. **RFM Analysis:** Customer segmentation, RFM metrics, and segment-level insights.
+Provides the project introduction and navigation to the different dashboard sections.
+
+### 2. Business Overview
+
+![Business Overview Dashboard](screenshots/business-overview.png)
+
+Presents overall business performance, customer-related KPIs, and key business metrics.
+
+### 3. RFM Analysis
+
+![RFM Analysis Dashboard](screenshots/rfm-analysis.png)
+
+Provides customer segmentation analysis, RFM metrics, and insights into different customer groups.
+
+### Live Interactive Dashboard
+
+**[View Live Power BI Dashboard ↗](https://app.powerbi.com/view?r=eyJrIjoiZjlkMzFiMjYtMTJjYy00ODllLWFmODgtYTc5NDQ0YjlkNTRiIiwidCI6IjhkYzU2OGVmLTY1MjctNGM0Ni1iYWIyLWE1YjI5MzYyZDljOSJ9)**
 
 ## Repository Structure
 
@@ -100,7 +112,9 @@ rfm-customer-segmentation-analysis/
 │   └── Lumora Home & Gifts Ltd – Customer Segmentation BRD.pdf
 │
 ├── screenshots/
-│   └── dashboard-preview.png
+│   ├── 1. home.jpg
+│   ├── 2. business_overview.jpg
+│   └── 3. rfm_analysis.jpg
 │
 └── README.md
 ```
