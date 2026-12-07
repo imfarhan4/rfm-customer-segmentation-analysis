@@ -68,23 +68,23 @@ These segments help identify customer value, purchasing engagement, and opportun
 
 ## Power BI Dashboard
 
-The interactive Power BI dashboard consists of three main pages:
+The interactive Power BI dashboard consists of three main pages.
 
 ### 1. Home / Navigation
 
-![Home and Navigation Dashboard](screenshots/1. home.jpg)
+![Home Dashboard](screenshots/1.%20home.jpg)
 
-Provides the project introduction and navigation to the different dashboard sections.
+Provides the project introduction and navigation to different dashboard sections.
 
 ### 2. Business Overview
 
-![Business Overview Dashboard](screenshots/2. business_overview.jpg)
+![Business Overview Dashboard](screenshots/2.%20business_overview.jpg)
 
 Presents overall business performance, customer-related KPIs, and key business metrics.
 
 ### 3. RFM Analysis
 
-![RFM Analysis Dashboard](screenshots/3. rfm_analysis.jpg)
+![RFM Analysis Dashboard](screenshots/3.%20rfm_analysis.jpg)
 
 Provides customer segmentation analysis, RFM metrics, and insights into different customer groups.
 
