@@ -72,19 +72,19 @@ The interactive Power BI dashboard consists of three main pages:
 
 ### 1. Home / Navigation
 
-![Home and Navigation Dashboard](screenshots/home-navigation.png)
+![Home and Navigation Dashboard](screenshots/1. home.jpg)
 
 Provides the project introduction and navigation to the different dashboard sections.
 
 ### 2. Business Overview
 
-![Business Overview Dashboard](screenshots/business-overview.png)
+![Business Overview Dashboard](screenshots/2. business_overview.jpg)
 
 Presents overall business performance, customer-related KPIs, and key business metrics.
 
 ### 3. RFM Analysis
 
-![RFM Analysis Dashboard](screenshots/rfm-analysis.png)
+![RFM Analysis Dashboard](screenshots/3. rfm_analysis.jpg)
 
 Provides customer segmentation analysis, RFM metrics, and insights into different customer groups.
 
